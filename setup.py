@@ -8,12 +8,12 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 has_cuda = torch.cuda.is_available()
 
 include_dirs = [
-    os.path.join(ROOT, "mast3r_slam/backend/include"),
+    os.path.join(ROOT, "aim_slam/backend/include"),
     os.path.join(ROOT, "thirdparty/eigen"),
 ]
 
 sources = [
-    "mast3r_slam/backend/src/gn.cpp",
+    "aim_slam/backend/src/gn.cpp",
 ]
 extra_compile_args = {
     "cores": ["j8"],
@@ -23,8 +23,8 @@ extra_compile_args = {
 if has_cuda:
     from torch.utils.cpp_extension import CUDAExtension
 
-    sources.append("mast3r_slam/backend/src/gn_kernels.cu")
-    sources.append("mast3r_slam/backend/src/matching_kernels.cu")
+    sources.append("aim_slam/backend/src/gn_kernels.cu")
+    sources.append("aim_slam/backend/src/matching_kernels.cu")
     extra_compile_args["nvcc"] = [
         "-O3",
         "-gencode=arch=compute_86,code=sm_86"

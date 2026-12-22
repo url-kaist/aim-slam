@@ -18,15 +18,15 @@ from in3d.image import Image
 from moderngl_window import resources
 from moderngl_window.timers.clock import Timer
 
-from mast3r_slam.frame import Mode
-from mast3r_slam.lietorch_utils import as_SE3
-from mast3r_slam.visualization_utils import (
+from aim_slam.frame import Mode
+from aim_slam.lietorch_utils import as_SE3
+from aim_slam.visualization_utils import (
     Frustums,
     Lines,
     depth2rgb,
     image_with_text,
 )
-from mast3r_slam.config import config, set_global_config
+from aim_slam.config import config, set_global_config
 
 
 @dataclasses.dataclass

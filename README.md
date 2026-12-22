@@ -2,7 +2,7 @@
 AIM-SLAM: Dense Monocular SLAM via Adaptive and Informative Multi-View Keyframe Prioritization with Foundation Model (ICRA 2026)
 
 ## Installation
-- Tested on Ubuntu 20.04, Python 3.10, PyTorch 2.5.1, CUDA 11.8 and an RTX 3090.
+- Tested on Ubuntu 22.04, Python 3.10, PyTorch 2.5.1, CUDA 11.8 and an RTX 3090.
 - Building the CUDA kernels requires the CUDA Toolkit (`nvcc`) matching `pytorch-cuda`. 
     - The kernels are built for `sm_86` (RTX 3090); for other GPUs, change `-gencode` in `setup.py`.
 ```bash

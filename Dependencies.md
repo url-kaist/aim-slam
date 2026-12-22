@@ -4,14 +4,14 @@ Here, we list the pieces of code included by AIM-SLAM.
 
 
 ### MASt3R-SLAM
-AIM-SLAM is built upon MASt3R-SLAM. `main.py`, `setup.py`, `config/`, `mast3r_slam/` and `resources/` include code from MASt3R-SLAM's codebase, modified for AIM-SLAM, and `main_ros.py` reuses parts of `main.py` (e.g., `run_backend`).
+AIM-SLAM is built upon MASt3R-SLAM. `main.py`, `setup.py`, `config/`, `aim_slam/` and `resources/` include code from MASt3R-SLAM's codebase, modified for AIM-SLAM, and `main_ros.py` reuses parts of `main.py` (e.g., `run_backend`).
 Please follow license of MASt3R-SLAM for these parts.
 
 License URL: https://github.com/rmurai0610/MASt3R-SLAM/blob/main/LICENSE.md
 
 
 ### DROID-SLAM
-Code in `mast3r_slam/backend/src/gn_kernels.cu` includes parts from DROID-SLAM's codebase (through MASt3R-SLAM).
+Code in `aim_slam/backend/src/gn_kernels.cu` includes parts from DROID-SLAM's codebase (through MASt3R-SLAM).
 Please follow license of DROID-SLAM for these parts.
 
 License URL: https://github.com/princeton-vl/DROID-SLAM/blob/main/LICENSE

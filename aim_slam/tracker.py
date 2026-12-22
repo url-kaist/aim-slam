@@ -1,8 +1,8 @@
 import lietorch
 import torch
 
-from mast3r_slam.frame import Frame
-from mast3r_slam.geometry import (
+from aim_slam.frame import Frame
+from aim_slam.geometry import (
     act_Sim3,
     point_to_ray_dist,
     get_pixel_coords,
@@ -10,14 +10,14 @@ from mast3r_slam.geometry import (
     project_calib,
     decide_use_extra_view
 )
-from mast3r_slam.nonlinear_optimizer import check_convergence, huber
-from mast3r_slam.config import config
-from mast3r_slam.mast3r_utils import (
+from aim_slam.nonlinear_optimizer import check_convergence, huber
+from aim_slam.config import config
+from aim_slam.mast3r_utils import (
     mast3r_match_asymmetric,
     cat_window
 )
 
-from mast3r_slam.utils import (
+from aim_slam.utils import (
     TicToc,
     printc,
     gather0

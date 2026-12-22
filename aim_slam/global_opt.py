@@ -1,12 +1,12 @@
 import lietorch
 import torch
-from mast3r_slam.config import config
-from mast3r_slam.frame import SharedKeyframes
-from mast3r_slam.geometry import constrain_points_to_ray
-from mast3r_slam.mast3r_utils import mast3r_match_symmetric
+from aim_slam.config import config
+from aim_slam.frame import SharedKeyframes
+from aim_slam.geometry import constrain_points_to_ray
+from aim_slam.mast3r_utils import mast3r_match_symmetric
 import mast3r_slam_backends
 
-from mast3r_slam.utils import TicToc
+from aim_slam.utils import TicToc
 
 import numpy as np
 from collections import defaultdict
@@ -14,8 +14,8 @@ from collections import defaultdict
 from collections import OrderedDict
 
 
-from mast3r_slam.geometry import act_Sim3, project_calib
-from mast3r_slam.lietorch_utils import get_scale_rot
+from aim_slam.geometry import act_Sim3, project_calib
+from aim_slam.lietorch_utils import get_scale_rot
 
 
 

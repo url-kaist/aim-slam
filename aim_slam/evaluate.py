@@ -1,8 +1,8 @@
 import pathlib
 import cv2
 import numpy as np
-from mast3r_slam.frame import SharedKeyframes
-from mast3r_slam.lietorch_utils import as_SE3
+from aim_slam.frame import SharedKeyframes
+from aim_slam.lietorch_utils import as_SE3
 from plyfile import PlyData, PlyElement
 import csv
 

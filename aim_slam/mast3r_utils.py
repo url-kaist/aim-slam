@@ -1,10 +1,10 @@
 import torch
 import lietorch
 
-from mast3r_slam.config import config
-import mast3r_slam.matching as matching
+from aim_slam.config import config
+import aim_slam.matching as matching
 
-from mast3r_slam.utils import TicToc, gather0
+from aim_slam.utils import TicToc, gather0
 
 
 def mast3r_match_symmetric(model, loop_window,  

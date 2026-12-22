@@ -3,7 +3,7 @@ from enum import Enum
 from typing import Optional
 import lietorch
 import torch
-from mast3r_slam.config import config
+from aim_slam.config import config
 
 
 from vggt_model.preprocess import preprocess_single_image

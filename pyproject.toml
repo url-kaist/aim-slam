@@ -16,5 +16,5 @@ dependencies = [
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["mast3r_slam"]
+include = ["aim_slam"]
 namespaces = false

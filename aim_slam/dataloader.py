@@ -5,7 +5,7 @@ import numpy as np
 import torch
 import yaml
 
-from mast3r_slam.config import config
+from aim_slam.config import config
 
 
 from vggt_model.preprocess import preprocess_single_image

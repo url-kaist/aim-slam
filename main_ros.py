@@ -33,17 +33,17 @@ from sensor_msgs.msg import Image, PointCloud2, PointField
 from std_msgs.msg import Header, ColorRGBA
 from visualization_msgs.msg import Marker, MarkerArray
 
-import mast3r_slam.evaluate as eval
-from mast3r_slam.config import load_config, config, set_global_config
-from mast3r_slam.dataloader import load_rosdataset
-from mast3r_slam.frame import Mode, SharedKeyframes, SharedStates, create_frame
-from mast3r_slam.global_opt import FactorGraph
-from mast3r_slam.lietorch_utils import as_SE3, as_SE3_matrix, as_Sim3
-from mast3r_slam.multiprocess_utils import new_queue, try_get_msg
-from mast3r_slam.tracker import FrameTracker
-from mast3r_slam.utils import TicToc, printc, get_gpu_usage
-from mast3r_slam.visualization import WindowMsg, run_visualization
-from mast3r_slam.visualization_utils import depth2rgb
+import aim_slam.evaluate as eval
+from aim_slam.config import load_config, config, set_global_config
+from aim_slam.dataloader import load_rosdataset
+from aim_slam.frame import Mode, SharedKeyframes, SharedStates, create_frame
+from aim_slam.global_opt import FactorGraph
+from aim_slam.lietorch_utils import as_SE3, as_SE3_matrix, as_Sim3
+from aim_slam.multiprocess_utils import new_queue, try_get_msg
+from aim_slam.tracker import FrameTracker
+from aim_slam.utils import TicToc, printc, get_gpu_usage
+from aim_slam.visualization import WindowMsg, run_visualization
+from aim_slam.visualization_utils import depth2rgb
 
 from vggt_model.model import VGGTInference
 from vggt_model.preprocess import preprocess_single_image
