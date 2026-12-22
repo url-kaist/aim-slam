@@ -39,10 +39,12 @@ bash scripts/eval_euroc.sh
 
 ## ROS 2
 - Tested with ROS 2 Humble. `scripts/ros2_euroc.sh` plays the ROS 2 bag in `datasets/euroc_ros2/V1_01_easy`.
-- To view the result, run `rviz2 -d scripts/ros2_rviz.rviz` in another terminal.
 ```bash
+# run
 source /opt/ros/humble/setup.bash
 bash scripts/ros2_euroc.sh
+# Rviz
+rviz2 -d scripts/ros2_rviz.rviz
 ```
 
 ## License
