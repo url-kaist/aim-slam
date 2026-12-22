@@ -1,0 +1,48 @@
+single_thread: True # False: run the backend asynchronously
+dataset:
+  subsample: 2 # frame stride
+  center_principle_point: True
+
+fast_mode:
+  save_stat: False # save timing/GPU statistics
+  # model optimization
+  model_compile: False
+
+matching:
+  max_iter: 10
+  lambda_init: 1e-8
+  convergence_thresh: 1e-6
+  dist_thresh: 1e-1 # distance in 3D space
+
+tracking:
+  min_match_frac: 0.05
+  max_iters: 50
+  lambda_init: 1e-7
+  rel_error: 1e-3
+  delta_norm: 1e-3
+  huber: 1.345
+  match_frac_thresh: 0.333
+  use_mvs: True
+  window_size: 5 # total number of (prev.keyframe + frame)
+  noise_var_scale: 6.0
+  sigma_ray: 0.003
+  sigma_dist: 1e+1
+  sigma_pixel: 1.0
+  sigma_depth: 1e+1 # NOTE: log-depth!
+  pixel_border: -10 # negative: allow pixels outside the image up to that distance
+  depth_eps: 1e-6
+  filtering_mode: weighted_pointmap # recent, first, weighted_pointmap, weighted_spherical, indep_conf
+
+local_opt:
+  do_loop_closure: True
+  pin: 1
+  C_conf: 0.0
+  Q_conf: 1.0
+  min_match_frac: 0.1
+  pixel_border: -10 # negative: allow pixels outside the image up to that distance
+  depth_eps: 1e-6
+  max_iters: 10
+  voxel_size: 0.25
+  sigma_pixel: 1.0
+  sigma_depth: 1e+1 # NOTE: log-depth!
+  delta_norm: 1e-8
